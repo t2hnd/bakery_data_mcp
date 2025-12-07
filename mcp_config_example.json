@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "bakery-data": {
+      "command": "python",
+      "args": [
+        "-m",
+        "bakery_data_mcp.server"
+      ],
+      "cwd": "/Users/tatsuroh/Documents/2025_Yamanashi_GenAIWS/bakery_data_mcp",
+      "env": {
+        "PYTHONPATH": "/Users/tatsuroh/Documents/2025_Yamanashi_GenAIWS/bakery_data_mcp/src"
+      }
+    }
+  }
+}
